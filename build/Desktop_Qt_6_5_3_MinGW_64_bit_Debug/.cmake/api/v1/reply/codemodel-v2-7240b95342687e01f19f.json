@@ -1,0 +1,105 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ParkingManager",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ParkingManager::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ParkingManager-Debug-88ccb38299ec619c4d30.json",
+					"name" : "ParkingManager",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ParkingManager_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ParkingManager_autogen-Debug-d696f1702c9a480ca241.json",
+					"name" : "ParkingManager_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ParkingManager_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ParkingManager_autogen_timestamp_deps-Debug-31dd865e7ab719519739.json",
+					"name" : "ParkingManager_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ParkingTest::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ParkingTest-Debug-123d2e7fb660a78b44df.json",
+					"name" : "ParkingTest",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ParkingTest_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ParkingTest_autogen-Debug-4c65d3e679c2fcaa6372.json",
+					"name" : "ParkingTest_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ParkingTest_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ParkingTest_autogen_timestamp_deps-Debug-ba24414ba0cbf585242d.json",
+					"name" : "ParkingTest_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug",
+		"source" : "D:/desk/new"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

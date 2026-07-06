@@ -1,0 +1,9 @@
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/ParkingManager.dir
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/ParkingTest.dir
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/test.dir
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/ParkingManager_autogen_timestamp_deps.dir
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/ParkingManager_autogen.dir
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/ParkingTest_autogen_timestamp_deps.dir
+D:/desk/new/build/Desktop_Qt_6_5_3_MinGW_64_bit_Debug/CMakeFiles/ParkingTest_autogen.dir

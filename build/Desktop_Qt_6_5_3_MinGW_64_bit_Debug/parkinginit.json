@@ -1,0 +1,10 @@
+{
+    "IP": "127.0.0.1",
+    "P_count": 500,
+    "P_fee": 25,
+    "account": "root",
+    "database": "car",
+    "park_name": "foryouos",
+    "password": "root",
+    "port": 3306
+}
